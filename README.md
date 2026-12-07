@@ -1,6 +1,6 @@
-# Laravel Go example app
+# Goblog
 
-A small example application built with [Laravel Go](https://laravel.com/go) (the official Laravel framework for Go). It demonstrates a Postgres-backed posts flow using Inertia + React, typed validation, route model binding, and session auth.
+A small blog app built with [Laravel Go](https://laravel.com/go) (the official Laravel framework for Go). It demonstrates a Postgres-backed posts flow using Inertia + React, typed validation, route model binding, and session auth.
 
 ## Stack
 
@@ -86,4 +86,4 @@ npm run dev
 
 ## Notes
 
-This is a small learning/test project for exploring Laravel Go. It is not licensed for distribution.
+This is a small learning/test project for exploring Laravel Go (no license).
